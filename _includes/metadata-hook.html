@@ -12,13 +12,14 @@
 
 <!-- Google Analytics (GA4): loaded via metadata-hook because GitHub Pages builds run
      without JEKYLL_ENV=production, so the theme's production-gated analytics block
-     (and PWA) never renders. -->
+     (and PWA) never renders.
+     New unified format (Nov 2026 Google Tag + Tag Manager merge): gtm.js loader with
+     the G- ID, no gtag('config') line — that mix is unsupported by Google. -->
 {% if site.analytics.google.id %}
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.analytics.google.id }}"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id={{ site.analytics.google.id }}"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
+  function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', '{{ site.analytics.google.id }}');
 </script>
 {% endif %}
