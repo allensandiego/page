@@ -9,6 +9,12 @@ toc: true
 mermaid: true
 ---
 
+> **Update (December 2026):** I have since retired the GTX 1650 + Qwen 3.5 2B setup—it proved too slow in practice, especially for interactive chat. My current 3-tier AI stack runs on a dedicated dual-GPU machine:
+> 1. **Primary:** **Qwen4 35B A3B** via **Basalt** on an **RTX 5060 Ti 16GB** ([175+ tok/s benchmark]({{ '/posts/benchmarking-qwen4-35b-a3b-basalt-single-gpu-16gb/' | relative_url }}))
+> 2. **Local Fallback:** **Qwen3.5 9B (`Q6_K`)** via **LM Studio** on an **RTX 3060 12GB**
+> 3. **Cloud Fallback:** **Google Gemini API**
+{: .prompt-info }
+
 ## 💡 Introduction: Repurposing Budget Silicon for 24/7 AI
 
 Like many homelab enthusiasts, I had a modest PC powered by an older 4th-gen Intel Core i5-4670 and an NVIDIA GeForce GTX 1650 (4 GB VRAM) that spent years faithfully handling media transcoding and light tasks. But as local LLMs matured in 2026, an intriguing vision took shape: 
