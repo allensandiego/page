@@ -96,15 +96,14 @@ panel: false
 </section>
 
 <!-- Recent Writings Section -->
-{% assign recent_posts = site.posts | limit: 3 %}
-{% if recent_posts.size > 0 %}
+{% if site.posts.size > 0 %}
 <section class="home-section">
   <div class="section-header">
     <h2 class="section-title">Recent Writings</h2>
     <p class="section-subtitle">Articles, guides, and thoughts on software engineering and system integration.</p>
   </div>
   <div id="post-list" class="flex-grow-1 px-xl-1">
-    {% for post in recent_posts %}
+    {% for post in site.posts limit: 3 %}
       <article class="card-wrapper card">
         <a href="{{ post.url | relative_url }}" class="post-preview row g-0 flex-md-row-reverse">
           {% if post.image %}
@@ -114,9 +113,9 @@ panel: false
           {% endif %}
           <div class="col-md-{% if post.image %}7{% else %}12{% endif %} px-md-3">
             <div class="card-body d-flex flex-column justify-content-between h-100">
-              <h1 class="card-title my-2 my-md-0">{{ post.title }}</h1>
+              <h3 class="card-title my-2 my-md-0">{{ post.title }}</h3>
               <div class="card-text">
-                <p>{{ post.excerpt | strip_html | truncate: 200 }}</p>
+                <p>{{ post.description | default: post.excerpt | strip_html | truncate: 200 }}</p>
               </div>
               <div class="post-meta d-flex flex-wrap align-items-center text-muted">
                 <div class="me-3">
@@ -136,7 +135,8 @@ panel: false
       </article>
     {% endfor %}
   </div>
-  <div class="section-footer">
+  <div class="section-footer d-flex justify-content-center gap-3 flex-wrap">
+    <a href="{{ '/posts/' | relative_url }}" class="btn-outline-custom">View All Posts <i class="fas fa-arrow-right"></i></a>
     <a href="{{ '/categories/' | relative_url }}" class="btn-outline-custom">Browse Categories <i class="fas fa-folder-open"></i></a>
   </div>
 </section>

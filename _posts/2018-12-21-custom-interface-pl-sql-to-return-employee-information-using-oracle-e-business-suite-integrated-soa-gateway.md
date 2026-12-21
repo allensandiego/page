@@ -3,6 +3,7 @@ layout: post
 title: "Custom Interface PL/SQL to return Employee Information using Oracle E-Business Suite Integrated SOA Gateway"
 date: 2018-12-21 04:40:00 +0000
 categories: ["Programming"]
+description: "Tutorial on creating, annotating, and deploying a custom PL/SQL REST interface in Oracle E-Business Suite Integrated SOA Gateway (ISG)."
 ---
 
 In my previous posts, I wrote about how to create custom interface types using Java as part of the Oracle E-Business Suite Integrated SOA Gateway. In this post, I will be building the service using the same requirement I had in the Application Module Service. Only this time, I will be using PL/SQL.

@@ -3,6 +3,7 @@ layout: post
 title: "Custom Interface Java Bean Service to return \"Hello World\" using Oracle E-Business Suite Integrated SOA Gateway"
 date: 2018-12-06 05:08:00 +0000
 categories: ["Programming"]
+description: "Step-by-step guide to creating and deploying a custom Java Bean Service REST interface in Oracle E-Business Suite Integrated SOA Gateway (ISG)."
 ---
 
 We recently upgraded our Oracle E-Business Suite and along with it was the Integrated SOA Gateway. At work, we usually have requirements for systems integration in which we uses flat files. However, since we already have the Integrated SOA Gateway, we decided to give it a try.

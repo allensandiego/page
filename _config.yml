@@ -40,6 +40,9 @@ analytics:
 # avatar on sidebar
 avatar: /assets/img/favicons/apple-touch-icon.png
 
+# fallback Open Graph / Twitter social preview image
+social_preview_image: /images/profile/512x512.jpg
+
 toc: true
 
 comments:

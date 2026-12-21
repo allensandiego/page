@@ -3,6 +3,7 @@ layout: post
 title: "A simple way to add a delete row function from a report in Oracle APEX"
 date: 2019-03-22 04:51:00 +0000
 categories: ["Programming"]
+description: "A simple, JavaScript-free approach to adding a delete-row button to an Oracle APEX Interactive Report."
 ---
 
 I had a requirement to add a delete button in an Interactive Report of Oracle APEX. I did some research online and found a few articles discussing on how to do this. But they are using java scripts and dynamic actions.

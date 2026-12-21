@@ -2,7 +2,7 @@
 layout: page
 title: Contact
 icon: fas fa-envelope
-order: 4
+order: 7
 ---
 
 Feel free to reach out:

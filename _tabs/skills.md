@@ -2,7 +2,7 @@
 layout: page
 title: Skills
 icon: fas fa-star
-order: 3
+order: 6
 ---
 
 {% for category in site.data.skills %}

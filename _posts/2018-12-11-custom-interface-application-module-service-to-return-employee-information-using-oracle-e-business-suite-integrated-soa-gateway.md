@@ -3,6 +3,7 @@ layout: post
 title: "Custom Interface Application Module Service to return Employee Information using Oracle E-Business Suite Integrated SOA Gateway"
 date: 2018-12-11 06:55:00 +0000
 categories: ["Programming"]
+description: "How to build and deploy a custom Application Module Service using OAF View Objects in Oracle E-Business Suite Integrated SOA Gateway (ISG)."
 ---
 
 In this post, I will create a custom interface using Application Module Service as opposed to the Java Bean Service in my previous post <a href="/posts/custom-interface-java-bean-service-to-return-hello-world-using-oracle-e-business-suite-integrated-soa-gateway/" target="_blank">here</a>.
