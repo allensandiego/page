@@ -1,7 +1,7 @@
 - title: Grimika
   subtitle: Multi-Game Wiki & Structured Database (Oracle APEX 26.1 / 26ai)
   description: Dark-themed multi-game wiki and structured game database built on Oracle APEX 26.1, Oracle AI Database 26ai, ORDS 26.1, and Cloudflare Workers, featuring faceted entity catalogs, community builds, hybrid AI search, and moderated wiki revisions.
-  link: '#'
+  link: https://gef984f3df9b4f9-autonomousdb.adb.us-sanjose-1.oraclecloudapps.com/ords/r/grimika/app/home
   internal_link: ./grimika
 
 - title: Talent
