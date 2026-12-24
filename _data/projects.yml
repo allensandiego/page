@@ -1,3 +1,9 @@
+- title: Grimika
+  subtitle: Multi-Game Wiki & Structured Database (Oracle APEX 26.1 / 26ai)
+  description: Dark-themed multi-game wiki and structured game database built on Oracle APEX 26.1, Oracle AI Database 26ai, ORDS 26.1, and Cloudflare Workers, featuring faceted entity catalogs, community builds, hybrid AI search, and moderated wiki revisions.
+  link: '#'
+  internal_link: ./grimika
+
 - title: Talent
   subtitle: Multi-Tenant Enterprise HCM Suite (Java 21 / Spring Boot 4)
   description: Multi-tenant SaaS HR & Talent platform featuring three integrated portals (Genesis Operator, Talent Workforce & ATS, and Career Candidate Portal) with PostgreSQL Row-Level Security (RLS) and Playwright Java E2E testing.
