@@ -1,3 +1,10 @@
+- title: HCM APEX
+  subtitle: Enterprise Human Capital Management (Oracle APEX 26.1 / 26ai)
+  description: Enterprise Human Capital Management application built declaratively with Oracle APEX 26.1 (APEXlang, Universal Theme 42 Redwood) and Oracle AI Database 26ai, featuring date-effective work structures, a configurable position title formula engine, interactive org and position tree hierarchies, Worker 360 profiles, custom PBKDF2 authentication, and RBAC with DAG role inheritance.
+  status: Ongoing Development (Live Demo)
+  link: https://hcm.allensandiego.com
+  internal_link: ./hcm-apex
+
 - title: Grimika
   subtitle: Multi-Game Wiki & Structured Database (Oracle APEX 26.1 / 26ai)
   description: Dark-themed multi-game wiki and structured game database built on Oracle APEX 26.1, Oracle AI Database 26ai, ORDS 26.1, and Cloudflare Workers, featuring faceted entity catalogs, community builds, hybrid AI search, and moderated wiki revisions.

@@ -1,0 +1,207 @@
+---
+layout: page
+title: HCM APEX — Enterprise Human Capital Management
+---
+
+<section class="hero-section">
+  <div class="hero-content">
+    <h1 class="hero-title"><span class="highlight">HCM APEX</span></h1>
+    <p class="hero-subtitle">Enterprise Human Capital Management • Oracle APEX 26.1 • Oracle AI Database 26ai • Redwood UI</p>
+    <p>
+      <span class="project-status-badge">Ongoing Development • Live Demo</span>
+    </p>
+    <p class="hero-description">
+      A declarative, enterprise Human Capital Management platform authored in Oracle APEX 26.1 APEXlang and backed by Oracle AI Database 26ai. Engineered for date-effective work structures, real-time position title formulas, hierarchical reporting trees, Worker 360 profiles, and role-based access control.
+    </p>
+    <div class="hero-cta">
+      <a href="https://hcm.allensandiego.com" class="btn-primary-custom" target="_blank" rel="noopener noreferrer">
+        <i class="fas fa-external-link-alt me-1"></i> Launch HCM APEX
+      </a>
+      <a href="#live-demo-access" class="btn-secondary-custom">
+        <i class="fas fa-key me-1"></i> Live Demo &amp; Test Account
+      </a>
+      <a href="#features" class="btn-secondary-custom">
+        <i class="fas fa-list-check me-1"></i> Key Features
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="mt-4">
+  <h2>About HCM APEX</h2>
+  <p>
+    <strong>HCM APEX</strong> is an enterprise Human Capital Management system authored declaratively with <strong>Oracle APEX 26.1 APEXlang</strong>, styled with <strong>Universal Theme 42 (Redwood Light)</strong>, and powered by <strong>Oracle AI Database 26ai</strong> on OCI Autonomous Database. Deployed through Oracle SQLcl, the application covers end-to-end HR operations across executive analytics, workforce management, work structures, hierarchical reporting trees, and enterprise RBAC security.
+  </p>
+  <p>
+    <strong>Project Status:</strong> HCM APEX is currently under <em>ongoing development</em>. Core workforce, work structure, tree hierarchy, and security modules are live in the demo environment, while additional enterprise capabilities and UI enhancements continue to be built and refined.
+  </p>
+</section>
+
+<section id="live-demo-access" class="mt-5">
+  <h2>Live Demo Access &amp; Test Account</h2>
+  <p>
+    You can explore the application directly using the pre-seeded demo account below:
+  </p>
+  <div class="callout callout-warning" style="background:#fff8e1;border-left:4px solid #f9a825;padding:0.85rem 1.1rem;border-radius:4px;margin-bottom:1.25rem;">
+    <strong>⚠️ Sandbox Environment Only</strong><br>
+    These are <strong>intentional, publicly-shared demo credentials</strong> for a pre-seeded, sandboxed demonstration environment.
+    The database contains only dummy/synthetic data. Do not enter real personal information when exploring the application.
+  </div>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Application</th>
+          <th>Role / Persona</th>
+          <th>Live Demo URL</th>
+          <th>Username</th>
+          <th>Password</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>HCM APEX Enterprise</strong></td>
+          <td>System Administrator</td>
+          <td><a href="https://hcm.allensandiego.com" target="_blank" rel="noopener noreferrer">hcm.allensandiego.com</a></td>
+          <td><code>hcm_admin</code></td>
+          <td><code>HcmAdmin2026!</code></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="features" class="mt-5">
+  <h2>Key Features</h2>
+
+  <h3>Workforce Management &amp; Analytics</h3>
+  <div class="project-grid">
+    <div class="project-card">
+      <div class="project-card-title">Executive Dashboard &amp; Analytics</div>
+      <p>
+        Real-time KPI cards (total headcount, active org units, active positions, and registered system users) alongside workforce composition metrics including person type distribution, open position fill rate, org health score, and 30-day activity.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Workforce Directory</div>
+      <p>
+        Unified worker roster joining persons, primary assignments, and linked system accounts with free-text search and filtering by person type and lifecycle status.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Worker 360 Profile</div>
+      <p>
+        Consolidated worker console surfacing identity KPIs, a date-effective career assignments timeline, family, dependents, and emergency contacts with beneficiary splits, and pre-hire employment history.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Career Assignments &amp; Lifecycle</div>
+      <p>
+        Date-effective assignments (<code>assignments</code> and <code>assignment_versions</code>) supporting primary assignment tracking, promotions, transfers, reorganizations, and full historical timelines.
+      </p>
+    </div>
+  </div>
+
+  <h3>Work Structures &amp; Hierarchies</h3>
+  <div class="project-grid">
+    <div class="project-card">
+      <div class="project-card-title">Configurable Position Title Engine</div>
+      <p>
+        Real-time reactive formula engine (<code>work_structures_pkg.format_position_title</code>) driven by configurable patterns (e.g., <code>{JOB_TITLE} - {ORG_UNIT}</code>) with smart delimiter trimming, APEX Dynamic Action recalculation, custom title overrides, and one-click formula reset.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Positions Console &amp; Budgeting</div>
+      <p>
+        Operational seat management with headcount limits, target FTE budgets, hiring statuses (<code>APPROVED</code>, <code>FROZEN</code>, <code>CLOSED</code>, <code>DRAFT</code>), critical role flags, incumbent tracking, and version history.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Locations, Org Units &amp; Jobs</div>
+      <p>
+        Date-effective management of physical and virtual work locations, organizational units with cost centers, job families, salary grades (min/mid/max bands), and FLSA exempt classifications.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Interactive Tree Hierarchy Visualizer</div>
+      <p>
+        Multi-purpose organizational (<code>LEGAL</code>, <code>OPERATIONAL</code>, <code>FINANCIAL</code>, <code>GEOGRAPHIC</code>) and position reporting (<code>ADMINISTRATIVE</code>, <code>PERFORMANCE</code>, <code>FUNCTIONAL</code>, <code>PROJECT</code>) trees with direct and dotted-line relationships and trigger-enforced cycle prevention.
+      </p>
+    </div>
+  </div>
+
+  <h3>Security, Governance &amp; Platform</h3>
+  <div class="project-grid">
+    <div class="project-card">
+      <div class="project-card-title">Custom Authentication &amp; Lockout</div>
+      <p>
+        Salted SHA-512 password hashing (10,000 PBKDF2 iterations) via <code>auth.authenticate</code>, configurable account lockout policies, and automatic <code>security_ctx</code> session initialization.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">RBAC with DAG Role Inheritance</div>
+      <p>
+        Atomic <code>resource.action</code> permissions, date-effective user-role assignments, directed acyclic graph (DAG) role inheritance with cycle prevention, and immutable JSON audit trails (<code>audit_logs</code> and <code>login_history</code>).
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Platform Lookups &amp; System Settings</div>
+      <p>
+        Master-detail lookup dictionaries, 18 shared dynamic LOVs, and a centralized configuration registry for company branding, currencies, security policies, and title formula patterns.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Bulk Operations &amp; Mobile-Responsive UI</div>
+      <p>
+        Transaction-safe PL/SQL <code>bulk_operations</code> package (batch updates, CSV import/export, subtree cloning) paired with a WCAG 2.1 AA mobile-responsive stylesheet featuring 48px touch targets, full-screen modals, and bottom navigation.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="architecture" class="mt-5">
+  <h2>Architecture &amp; Engineering Highlights</h2>
+  <div class="project-grid">
+    <div class="project-card">
+      <div class="project-card-title">Declarative APEXlang Source</div>
+      <p>
+        25+ pages, 18 dynamic LOVs, navigation menus, and shared components stored as version-controlled <code>.apx</code> files, validated and deployed in a single command via SQLcl (<code>apex validate</code> and <code>apex import</code>).
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Date-Effective Temporal Model</div>
+      <p>
+        Separates immutable entity headers from <code>*_versions</code> tables using single <code>effective_date</code> snapshots resolved through <code>*_current_v</code> views.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Mandatory 5-Column Audit Trail</div>
+      <p>
+        Every table automatically maintains <code>created_by</code>, <code>created_on</code>, <code>last_updated_by</code>, <code>last_updated_on</code>, and <code>last_session_id</code> via row triggers bound to <code>security_ctx</code>.
+      </p>
+    </div>
+    <div class="project-card">
+      <div class="project-card-title">Playwright E2E &amp; k6 Stress Testing</div>
+      <p>
+        Automated Playwright E2E suite verifying dashboards, modals, and mobile accessibility, plus k6 load testing up to 100 concurrent virtual users (~326 ms avg / 858 ms p95 latency on OCI Autonomous Database 26ai).
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="tech-stack" class="mt-5">
+  <h2>Tech Stack</h2>
+  <ul class="skills-list">
+    <li>Oracle APEX 26.1</li>
+    <li>APEXlang Declarative Source</li>
+    <li>Oracle AI Database 26ai (OCI Autonomous Database)</li>
+    <li>Oracle REST Data Services (ORDS)</li>
+    <li>PL/SQL</li>
+    <li>Universal Theme 42 (Redwood Light)</li>
+    <li>Oracle SQLcl 26.1</li>
+    <li>Playwright E2E Testing</li>
+    <li>k6 Performance Testing</li>
+    <li>Mobile-Responsive CSS (WCAG 2.1 AA)</li>
+  </ul>
+</section>
